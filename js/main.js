@@ -14,13 +14,13 @@
     { id: 'v4', title: 'On the CDJs', sub: 'Club set', dur: '0:37' },
     { id: 'v5', title: 'Levernasia', sub: 'Club night', dur: '0:32' },
     { id: 'v9', title: 'Peak hour', sub: 'Club set', dur: '0:55' },
-    { id: 'v6', title: 'Day party', sub: 'Private event', dur: '0:20', wide: true },
+    { id: 'v6', title: 'Day party', sub: 'Private event', dur: '0:20' },
     { id: 'v8', title: 'Open-air stage', sub: 'Live event', dur: '0:38' },
-    { id: 'v2', title: 'Red room', sub: 'Club set', dur: '1:11' },
-    { id: 'v3', title: 'Lasers on', sub: 'Club set', dur: '1:00' },
-    { id: 'v7', title: 'After dark', sub: 'Club set', dur: '0:30' },
+    { id: 'v2', title: 'Night shift', sub: 'Club set', dur: '1:11' },
+    { id: 'v3', title: 'Lasers on', sub: 'Levernasia', dur: '1:00' },
+    { id: 'v7', title: 'After dark', sub: 'Levernasia', dur: '0:30' },
   ];
-  const DIMS = {"bcb-crowd":[1049,694],"bcb-glow":[991,684],"bcb-hands":[961,640],"bcb-headphones":[1290,684],"bcb-white":[1600,1066],"club-blue":[721,1080],"club-red":[772,1157],"decks-purple":[736,1103],"host-blush":[552,982],"host-emerald":[569,1011],"host-floral":[569,1011],"host-pink-mic":[675,1200],"host-stage-mic":[541,812],"host-stage-trees":[1140,760],"host-teal-lehenga":[570,759],"host-white-gown":[569,759],"jacket-controller":[542,813],"levernasia-booth":[1097,1586],"levernasia-crowd":[1320,879],"levernasia-sign":[770,1143],"levernasia-wall":[831,1247],"logo":[986,493],"pink-amber":[1012,1518],"pink-controller":[792,1188],"pink-headphones":[720,1080],"pink-shades":[754,1131],"pink-smile":[725,1088],"pioneer-black":[810,1080],"portrait-candid":[567,851],"ring":[1057,1410],"street-controller":[579,757],"studio-headphones":[463,695],"wedding-decks-red":[851,1135],"wedding-decks-red2":[1065,1419]};
+  const DIMS = {"bcb-crowd":[1600,1059],"bcb-glow":[1600,1104],"bcb-hands":[1600,1066],"bcb-headphones":[1600,848],"bcb-white":[1600,1066],"club-blue":[1068,1600],"club-red":[1068,1600],"decks-purple":[1068,1600],"host-blush":[899,1600],"host-emerald":[900,1600],"host-floral":[900,1600],"host-pink-mic":[900,1600],"host-stage-mic":[1066,1600],"host-stage-trees":[1600,1067],"host-teal-lehenga":[1202,1600],"host-white-gown":[1199,1600],"jacket-controller":[1067,1600],"levernasia-booth":[1097,1586],"levernasia-crowd":[1600,1065],"levernasia-sign":[1078,1600],"levernasia-wall":[1066,1600],"logo":[986,493],"pink-amber":[1012,1518],"pink-controller":[1067,1600],"pink-headphones":[1067,1600],"pink-shades":[1067,1600],"pink-smile":[1066,1600],"pioneer-black":[1200,1600],"portrait-candid":[1066,1600],"ring":[1199,1600],"street-controller":[1224,1600],"studio-headphones":[1066,1600],"wedding-decks-red":[1200,1600],"wedding-decks-red2":[1201,1600]};
   const PHOTOS = [
     ['ring', 'portrait'], ['bcb-crowd', 'club'], ['host-white-gown', 'stage'], ['pink-controller', 'portrait'],
     ['levernasia-booth', 'club'], ['host-stage-trees', 'stage'], ['decks-purple', 'club'], ['studio-headphones', 'portrait'],
